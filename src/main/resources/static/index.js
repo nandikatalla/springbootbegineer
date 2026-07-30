@@ -1,3 +1,5 @@
+// alert("Hello from javaScript");
+
 var users = [
     {
         "image" : "/images/john.png",
