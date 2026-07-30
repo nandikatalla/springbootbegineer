@@ -1,5 +1,5 @@
 h1 {
-    color: blue;
+    color: rgb(130, 130, 178);
 }
 
 .navbar {
@@ -14,11 +14,11 @@ h1 {
 .navbar a{
     padding: 25px;
     text-decoration: none;
-    color: grey;
+    color: rgb(69, 51, 51);
 }
 
 .navbar a:hover {
-    color: black;
+    color: rgb(138, 207, 167);
 }
 
 body {
